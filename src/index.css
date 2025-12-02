@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Star Rating UI */
+.star-rating {
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.star {
+  color: #ccc;
+  margin-right: 5px;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+
+.star.filled {
+  color: gold;
+}

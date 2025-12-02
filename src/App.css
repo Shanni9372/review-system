@@ -1,0 +1,22 @@
+.star-container {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.star {
+  color: gray;
+  margin-right: 5px;
+}
+
+.star.selected {
+  color: gold;
+}
+
+.review-item {
+  background: #f8f9fa;
+}
+
+.review-box {
+  max-height: 80vh;
+  overflow-y: auto;
+}
